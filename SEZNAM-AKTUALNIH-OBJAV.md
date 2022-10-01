@@ -1,6 +1,6 @@
-**SEZNAM AKTUALNIH OBJAV**
+**SEZNAM AKTUALNIH OBJAV kar se da kronološko**
 
-[International Hydropower Association (IHA)21,346 followers](https://www.linkedin.com/company/international-hydropower-association/?miniCompanyUrn=urn%3Ali%3Afs_miniCompany%3A382090)5h • 5 hours ago
+**[International Hydropower Association (IHA)21,346 followers](https://www.linkedin.com/company/international-hydropower-association/?miniCompanyUrn=urn%3Ali%3Afs_miniCompany%3A382090)5h • 5 hours ago**
 
 📰 Why is Everyone Talking About Pumped Storage Hydropower?
 
